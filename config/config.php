@@ -1,0 +1,14 @@
+<?php 
+$host="localhost";
+$db_user="root";
+$db_password="";
+$db_name="attendance";
+
+$conn=mysqli_connect($host,$db_user,$db_password,$db_name);
+
+if(!$conn){
+    echo "Database Connection Failed";
+}
+
+
+?>
